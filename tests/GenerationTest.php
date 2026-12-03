@@ -1,6 +1,6 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json\Tests;
+namespace Propel\Behavior\Json\Tests;
 
 use JsonCoverageRecord;
 use JsonCoverageRecordQuery;
@@ -26,7 +26,7 @@ final class GenerationTest extends TestCase
         <column name="id" type="INTEGER" primaryKey="true" autoIncrement="true" />
         <column name="label" type="VARCHAR" />
         <column name="payload" type="JSON" />
-        <behavior name="Gautrot\Propel\Behavior\Json\JsonBehavior" />
+        <behavior name="Propel\Behavior\Json\JsonBehavior" />
     </table>
 </database>
 XML;

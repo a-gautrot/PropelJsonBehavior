@@ -1,8 +1,8 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json;
+namespace Propel\Behavior\Json;
 
-use Gautrot\Propel\Behavior\Json\Tests\fixtures\JsonModelCriteria;
+use Propel\Behavior\Json\Tests\fixtures\JsonModelCriteria;
 use InvalidArgumentException;
 use JsonException;
 use LogicException;

@@ -45,11 +45,11 @@ Finally, regenerate Propel models after updating the schema:
 vendor/bin/propel model:build
 ```
 
-If the name `json` is not discovered, use `Gautrot\Propel\Behavior\Json\JsonBehavior` as the behavior name:
+If the name `json` is not discovered, use `Propel\Behavior\Json\JsonBehavior` as the behavior name:
 
 ```xml
 
-<behavior name="Gautrot\Propel\Behavior\Json\JsonBehavior"/>
+<behavior name="Propel\Behavior\Json\JsonBehavior"/>
 ```
 
 ## Usage

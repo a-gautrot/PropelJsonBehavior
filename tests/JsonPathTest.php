@@ -1,8 +1,8 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json\Tests;
+namespace Propel\Behavior\Json\Tests;
 
-use Gautrot\Propel\Behavior\Json\JsonPath;
+use Propel\Behavior\Json\JsonPath;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
