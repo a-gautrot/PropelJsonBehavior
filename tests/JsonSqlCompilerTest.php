@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Gautrot\Propel\Behavior\Json\Tests;
+namespace Propel\Behavior\Json\Tests;
 
-use Gautrot\Propel\Behavior\Json\JsonPath;
-use Gautrot\Propel\Behavior\Json\JsonSqlCompiler;
+use Propel\Behavior\Json\JsonPath;
+use Propel\Behavior\Json\JsonSqlCompiler;
 use InvalidArgumentException;
 use JsonException;
 use PHPUnit\Framework\Attributes\DataProvider;

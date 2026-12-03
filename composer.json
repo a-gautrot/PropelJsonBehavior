@@ -34,17 +34,17 @@
   },
   "autoload": {
     "psr-4": {
-      "Gautrot\\Propel\\Behavior\\Json\\": "src/"
+      "Propel\\Behavior\\Json\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Gautrot\\Propel\\Behavior\\Json\\Tests\\": "tests/"
+      "Propel\\Behavior\\Json\\Tests\\": "tests/"
     }
   },
   "extra": {
     "name": "json",
-    "class": "\\Gautrot\\Propel\\Behavior\\Json\\JsonBehavior",
+    "class": "\\Propel\\Behavior\\Json\\JsonBehavior",
     "branch-alias": {
       "dev-main": "1.0.x-dev"
     }

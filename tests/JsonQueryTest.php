@@ -1,6 +1,6 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json\Tests;
+namespace Propel\Behavior\Json\Tests;
 
 use InvalidArgumentException;
 use JsonBehaviorRecord;
@@ -45,7 +45,7 @@ final class JsonQueryTest extends TestCase
     <foreign-key foreignTable="json_behavior_record" phpName="Parent" refPhpName="Children">
       <reference local="parent_id" foreign="id" />
     </foreign-key>
-    <behavior name="Gautrot\Propel\Behavior\Json\JsonBehavior" />
+    <behavior name="Propel\Behavior\Json\JsonBehavior" />
   </table>
 </database>
 XML;

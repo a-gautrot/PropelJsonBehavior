@@ -1,8 +1,8 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json\Tests;
+namespace Propel\Behavior\Json\Tests;
 
-use Gautrot\Propel\Behavior\Json\JsonBehavior;
+use Propel\Behavior\Json\JsonBehavior;
 use LogicException;
 use PHPUnit\Framework\TestCase;
 use Propel\Generator\Config\QuickGeneratorConfig;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json\Tests\fixtures;
+namespace Propel\Behavior\Json\Tests\fixtures;
 
-use Gautrot\Propel\Behavior\Json\JsonQueryTrait;
+use Propel\Behavior\Json\JsonQueryTrait;
 use Propel\Runtime\ActiveQuery\ModelCriteria;
 
 /**

@@ -1,6 +1,6 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\Json;
+namespace Propel\Behavior\Json;
 
 use LogicException;
 use Propel\Generator\Util\PhpParser;
